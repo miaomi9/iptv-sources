@@ -1,4 +1,4 @@
-# List for **iptv.org stream China**
+# List for **iptv.org stream China**(Rollback)
 
 > M3U: [o_s_cn.m3u](/o_s_cn.m3u), TXT: [o_s_cn.txt](/txt/o_s_cn.txt)
 
@@ -353,4 +353,4 @@
 | 347 | Yanbian Cinese Comprehensive Channel [Not 24/7] | srs.iybtv.cn | <https://srs.iybtv.cn/video/YBTV11/index.m3u8> |
 | 348 | CND Film Discovery Channel | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub> |
 
-Updated at **Thu Dec 03 2026 09:38:28 GMT+0000 (Coordinated Universal Time)**
+Updated at **Fri Dec 04 2026 07:01:45 GMT+0000 (Coordinated Universal Time)**
